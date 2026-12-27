@@ -43,7 +43,7 @@
         <plugins>
             <!-- Compiler Plugin -->
             <plugin>
-                <groupId>apache.maven.plugins</groupId>
+                <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.11.0</version>
                 <configuration>
@@ -53,13 +53,13 @@
             </plugin>
             <!-- Surefire Plugin for running tests -->
             <plugin>
-                <groupId>apache.maven.plugins</groupId>
+                <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
             </plugin>
             <!-- Exec Plugin for running CLI from maven -->
             <plugin>
-                <groupId>codehaus.mojo</groupId>
+                <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.1.1</version>
                 <configuration>
